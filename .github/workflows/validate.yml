@@ -24,8 +24,6 @@ jobs:
       - uses: hacs/action@main
         with:
           category: integration
-          # the logo is not in home-assistant/brands yet
-          ignore: brands
 
   tests:
     runs-on: ubuntu-latest

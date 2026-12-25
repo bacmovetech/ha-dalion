@@ -14,8 +14,8 @@ The DALION user manual describes the complete setup with Home Assistant:
 
 ## Requirements
 
-- A DALION with a firmware that has the **Discovery Mode** setting
-  (**Settings, MQTT** in the DALION web interface).
+- A DALION with firmware 2.65.0 or later, which has the **Discovery Mode**
+  setting (**Settings, MQTT** in the DALION web interface).
 - An MQTT broker, for example the Mosquitto broker app of Home Assistant.
 - The [MQTT integration](https://www.home-assistant.io/integrations/mqtt/) of
   Home Assistant, connected to this broker.

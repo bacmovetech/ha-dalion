@@ -8,6 +8,10 @@ each DALION by itself and adds its lamps, groups, sensors, push buttons and
 commanders, with the names configured in the DALION. States are updated as
 soon as they change.
 
+The DALION user manual describes the complete setup with Home Assistant:
+[English](https://docs.bacmove.com/docs/dalion/en/integration-home-assistant),
+[français](https://docs.bacmove.com/docs/dalion/fr/integration-home-assistant).
+
 ## Requirements
 
 - A DALION with a firmware that has the **Discovery Mode** setting

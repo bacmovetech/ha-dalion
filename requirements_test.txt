@@ -1,0 +1,4 @@
+pytest-homeassistant-custom-component==0.13.375
+pydalionapimqtt @ git+https://github.com/bacmovetech/pydalionapimqtt.git@9019c88bd66320ba7a8b3fd608999361bdfe6bc6
+# same version as Home Assistant (the test plugin patches it)
+habluetooth==7.1.2

@@ -11,7 +11,7 @@
           "base_topic": "Base topic"
         },
         "data_description": {
-          "base_topic": "Base topic of the DALION, dalion/<serial number> by default"
+          "base_topic": "Base topic of the DALION, dalion/serial-number by default"
         }
       }
     },

@@ -4,9 +4,18 @@ Home Assistant integration for the [DALION](https://www.bacmove.com) DALI gatewa
 by Technologies BACMOVE Inc.
 
 The DALION and Home Assistant use the same MQTT broker. The integration finds
-each DALION by itself and adds its DALI lamps, groups and channels as lights
-(on/off, brightness, colour temperature of DT8 Tc lights, DALI scenes as
-effects), updated as soon as they change.
+each DALION by itself and adds, with the names configured in the DALION:
+
+| DALION | Home Assistant |
+| --- | --- |
+| DALI lamps, groups, channels | Lights: on/off, brightness, colour temperature (DT8 Tc), DALI scenes as effects |
+| Lamp failures | Binary sensors (problem, diagnostic) |
+| Occupancy sensors | Binary sensors (occupancy) |
+| Light sensors | Sensors (illuminance, lx) |
+| Push buttons | Events: press, release, short press, long press start, long press stop |
+| Commanders | Switches: on starts the commander, off stops it |
+
+States are updated as soon as they change.
 
 ## Requirements
 

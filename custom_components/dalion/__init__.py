@@ -25,7 +25,13 @@ from .const import (
     MANUFACTURER,
 )
 
-PLATFORMS: list[Platform] = [Platform.LIGHT]
+PLATFORMS: list[Platform] = [
+    Platform.BINARY_SENSOR,
+    Platform.EVENT,
+    Platform.LIGHT,
+    Platform.SENSOR,
+    Platform.SWITCH,
+]
 
 type DalionConfigEntry = ConfigEntry[Dalion]
 

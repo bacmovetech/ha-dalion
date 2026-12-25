@@ -1,0 +1,16 @@
+{
+  "domain": "dalion",
+  "name": "DALION",
+  "codeowners": ["@bacmovetech"],
+  "config_flow": true,
+  "dependencies": ["mqtt"],
+  "documentation": "https://github.com/bacmovetech/ha-dalion",
+  "integration_type": "hub",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/bacmovetech/ha-dalion/issues",
+  "mqtt": ["dalion/+/info"],
+  "requirements": [
+    "pydalionapimqtt@git+https://github.com/bacmovetech/pydalionapimqtt.git@9019c88bd66320ba7a8b3fd608999361bdfe6bc6"
+  ],
+  "version": "0.1.0"
+}

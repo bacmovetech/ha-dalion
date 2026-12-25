@@ -1,0 +1,28 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "confirm": {
+        "description": "Add the DALION {name} ({model}, serial number {serial_number})? Set its MQTT Discovery Mode to DALION Integration."
+      },
+      "user": {
+        "description": "The DALION must be connected to the same MQTT broker as Home Assistant, with its Discovery Mode set to DALION Integration.",
+        "data": {
+          "base_topic": "Base topic"
+        },
+        "data_description": {
+          "base_topic": "Base topic of the DALION, dalion/<serial number> by default"
+        }
+      }
+    },
+    "error": {
+      "no_device": "No DALION answers on this base topic"
+    },
+    "abort": {
+      "already_configured": "This DALION is already configured",
+      "invalid_discovery_info": "Invalid DALION information message",
+      "mqtt_not_configured": "Configure the MQTT integration first",
+      "mqtt_not_connected": "The MQTT integration is not connected to its broker"
+    }
+  }
+}
